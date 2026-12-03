@@ -153,6 +153,7 @@
       <DependentUpon>Model1.edmx</DependentUpon>
     </Compile>
     <Compile Include="Models\Class.cs" />
+    <Compile Include="Models\gitexamclass.cs" />
     <Compile Include="Models\profileclass.cs" />
     <Compile Include="Models\updateclass.cs" />
     <Compile Include="Models\userloginclass.cs" />
