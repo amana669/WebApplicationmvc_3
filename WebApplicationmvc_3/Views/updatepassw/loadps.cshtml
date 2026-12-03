@@ -1,0 +1,38 @@
+﻿@model WebApplicationmvc_3.Models.updateclass
+@{
+    ViewBag.Title = "loadps";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>loadps</h2>
+<div>
+    @using (Html.BeginForm("loadps","updatepassw",FormMethod.Post))
+            {
+                <div>
+                    <label>Old Password:</label>
+                </div>
+                <div>
+                    @Html.TextBoxFor(m => m.oldpassword)
+                </div>
+
+                <div>
+                    <label>New password:</label>
+                </div>
+                <div>
+                    @Html.TextBoxFor(m=>m.newpassword)
+                </div>
+
+                <div>
+                    <label>Confirm Password</label>
+                </div>
+                <div>
+                    @Html.TextBoxFor(m=>m.confpassword)
+                    @Html.ValidationMessageFor(m=>m.confpassword)
+                </div>
+
+                <div>
+                    <input type="submit" value="update" />
+                </div>
+
+            }
+</div>

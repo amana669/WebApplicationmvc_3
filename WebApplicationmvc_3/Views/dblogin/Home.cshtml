@@ -1,0 +1,14 @@
+﻿@model WebApplicationmvc_3.Models.profileclass
+@{
+    ViewBag.Title = "Home";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Home</h2>
+<div>
+    @Html.ActionLink("view user profile", "profileload", "profiledb")
+    
+</div>
+<div>
+    @Html.ActionLink("Change Password", "loadps", "updatepassw")
+</div>

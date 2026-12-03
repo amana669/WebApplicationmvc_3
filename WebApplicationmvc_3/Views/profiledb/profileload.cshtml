@@ -1,0 +1,50 @@
+﻿@model WebApplicationmvc_3.Models.profileclass
+@{
+    ViewBag.Title = "profileload";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>profileload</h2>
+<div>
+    @using (Html.BeginForm("profileload", "profiledb", FormMethod.Get))
+    {
+        <div>
+            <label>Enter the Name:</label>
+        </div>
+        <div>
+            @Html.TextBoxFor(m => m.Name)
+            @Html.ValidationMessageFor(m => m.Name)
+        </div>
+
+        <div>
+            <label>Enter the Age:</label>
+        </div>
+        <div>
+            @Html.TextBoxFor(m => m.Age)
+            @Html.ValidationMessageFor(m => m.Age)
+        </div>
+
+        <div>
+            <label>Email:</label>
+        </div>
+        <div>
+            @Html.TextBoxFor(m => m.Email)
+        </div>
+
+
+        <div>
+            <label>Photo:</label>
+        </div>
+        <div>
+            <img src="Url.content(@Model.Photo)" alt="hii" height="300" width="250" />
+        </div>
+        <div>
+            <input type="submit" value="update" />
+            @Html.DisplayFor(m => m.msg)
+        </div>
+        <div>
+            @Html.ActionLink("back to home", "Home", "dblogin")
+        </div>
+    }
+
+</div>

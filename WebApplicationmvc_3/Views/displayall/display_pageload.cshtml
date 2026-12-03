@@ -1,0 +1,33 @@
+﻿
+@{
+    ViewBag.Title = "display_pageload";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>display_pageload</h2>
+<div>
+    @using(Html.BeginForm("display_pageload", "displayall",FormMethod.Get))
+     {
+                <table id="t1" class="table table-hover">
+                    <tr>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Address</th>
+                        <th>Email</th>
+                        <th>Photo</th>
+                    </tr>
+                    @foreach (var item in ViewBag.fulldetails)
+                     {
+                        <tr>
+                            <td>@item.Name</td>
+                            <td>@item.Age</td>
+                            <td>@item.Address</td>
+                            <td>@item.Email</td>
+                            <td>
+                                <img src="@Url.Content(item.Photo)" alt="image" height="50" width="50" />
+                            </td>
+                        </tr>
+                     }
+                </table>
+     }
+</div>
